@@ -1,0 +1,35 @@
+*{
+  margin:0px;
+  padding:0px;
+  box-sizing: border-box  ;
+}
+body{
+  background-color: black;
+}
+.container{
+  text-align: center;
+  width:90%;
+  margin:40px;
+  cd 
+}
+h1{
+  color:green;
+}
+form{
+ display: flex;
+ gap:10px;
+ justify-content: center;
+}
+input{
+  flex:1;
+  padding:10px;
+  outline:none;
+}
+
+h2{
+  color:green
+}
+
+.profile{
+   margin:10px;
+}
