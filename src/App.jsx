@@ -57,7 +57,7 @@ const App=()=>{
           </div>
 
           <div className="repo">
-            {
+            {   
               repo.length>0 && (
                 <div>
                   <h1>Repository Detail</h1>
